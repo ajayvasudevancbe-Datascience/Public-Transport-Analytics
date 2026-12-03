@@ -39,12 +39,11 @@ The database contains **8 related tables**:
 ```text
 Transport_DB/
 ├── README.md
-├── transport_sql_500_queries.sql       # Original practice file (preserved)
 └── transport_operations_analysis.sql   # Clean setup and curated analysis queries
 ```
 
 ## How to run
-1. Install MySQL 8.0 or later (the curated script uses CTEs and window functions).
+1. Install MySQL 8.0 or later (the script uses CTEs and window functions).
 2. Open MySQL Workbench or your MySQL client.
 3. Run `transport_operations_analysis.sql`.
 4. Execute the analysis queries from top to bottom, or select individual queries.
